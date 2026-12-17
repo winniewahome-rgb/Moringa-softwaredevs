@@ -1,0 +1,319 @@
+/* css for my portfolio*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. COLOUR VARIABLES */
+
+:root {
+    --charcoal: #292929;
+    --dark-grey: #3b3b3b;
+    --medium-grey: #686868;
+    --light-grey: #eeeeee;
+    --soft-grey: #f6f6f6;
+    --mustard: #c49a28;
+    --dark-mustard: #a77e16;
+    --white: #ffffff;
+}
+
+/* 3. GENERAL STYLING */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--soft-grey);
+    color: var(--charcoal);
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* 4. HEADER */
+
+header {
+    background-color: var(--charcoal);
+    color: var(--white);
+    padding: 15px 7%;
+    border-bottom: 4px solid var(--mustard);
+}
+
+/* 5. NAVIGATION */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--white);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--mustard);
+}
+
+.logo span {
+    transition: color 0.3s ease;
+}
+
+.logo:hover span {
+    color: var(--mustard);
+}
+
+/* NAVIGATION LIST */
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--light-grey);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* NAVIGATION HOVER EFFECT */
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--mustard);
+    transition: width 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--mustard);
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* 6. RESUME BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: var(--mustard);
+    color: var(--charcoal);
+    padding: 10px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--white);
+    color: var(--charcoal);
+    transform: translateY(-3px);
+}
+
+/* 7. HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(
+        120deg,
+        var(--soft-grey) 60%,
+        #e5dfcf 100%
+    );
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    max-width: 850px;
+}
+
+/* EYEBROW TEXT */
+
+.eyebrow {
+    color: var(--dark-mustard);
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* MAIN HEADING */
+
+.hero h1 {
+    color: var(--charcoal);
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+    font-weight: 800;
+}
+
+/* HERO DESCRIPTION */
+
+.lead {
+    color: var(--medium-grey);
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+/* 8. HERO BUTTONS */
+
+.hero-actions {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.hero-actions a {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* FIRST BUTTON */
+
+.hero-actions a:first-child {
+    background-color: var(--mustard);
+    color: var(--charcoal);
+    border: 2px solid var(--mustard);
+}
+
+.hero-actions a:first-child:hover {
+    background-color: var(--dark-mustard);
+    border-color: var(--dark-mustard);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* SECOND BUTTON */
+
+.hero-actions a:last-child {
+    background-color: transparent;
+    color: var(--charcoal);
+    border: 2px solid var(--charcoal);
+}
+
+.hero-actions a:last-child:hover {
+    background-color: var(--charcoal);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* 9. FOCUS ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 3px solid var(--mustard);
+    outline-offset: 4px;
+}
+
+/* 10. RESPONSIVE DESIGN */
+
+/* TABLETS */
+
+@media screen and (max-width: 992px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 70px 7%;
+    }
+
+}
+
+/* MOBILE PHONES */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    nav ul li a {
+        font-size: 15px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .lead {
+        font-size: 16px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-actions a {
+        text-align: center;
+        width: 100%;
+    }
+
+}
