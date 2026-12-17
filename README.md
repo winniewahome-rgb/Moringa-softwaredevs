@@ -7,3 +7,4 @@ We are learning:
 3. Html
 4. Css
 5. JS
+ohh nano is kind of alot

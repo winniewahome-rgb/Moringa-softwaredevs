@@ -1,0 +1,360 @@
+/*WANGUI WAHOME PORTFOLIO Colour theme: Mustard and Grey */
+
+/* COLOUR PALETTE */
+:root {
+    --mustard: #C49A24;
+    --dark-mustard: #9F7815;
+    --light-mustard: #E5C66A;
+    --charcoal: #292929;
+    --dark-grey: #414141;
+    --medium-grey: #777777;
+    --light-grey: #E8E7E3;
+    --off-white: #F7F6F2;
+    --white: #FFFFFF;
+    --text: #333333;
+}
+
+/* GENERAL STYLING */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--text);
+    background-color: var(--off-white);
+}
+
+/* HEADER */
+header {
+    background-color: var(--charcoal);
+    color: var(--white);
+    padding: 26px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    border-bottom: 5px solid var(--mustard);
+}
+
+header h1 {
+    margin: 0;
+    color: var(--white);
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+}
+
+/* NAVIGATION BAR */
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: inline-block;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+/* NAVIGATION HOVER EFFECT */
+nav a:hover {
+    color: var(--charcoal);
+    background-color: var(--light-mustard);
+    transform: translateY(-2px);
+}
+
+/* MAIN CONTENT */
+main {
+    width: 88%;
+    max-width: 1100px;
+    margin: 42px auto;
+}
+
+section {
+    margin: 30px 0;
+}
+
+/* HEADINGS */
+h2, h3, h4 {
+    color: var(--charcoal);
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--mustard);
+}
+
+h4.likes-main {
+    font-size: 1.25rem;
+    margin: 28px 0 12px;
+    padding-left: 12px;
+    border-left: 5px solid var(--mustard);
+}
+
+p {
+    margin-bottom: 18px;
+}
+
+/* PROFILE IMAGE */
+figure {
+    width: fit-content;
+    max-width: 100%;
+    margin: 30px auto;
+    padding: 12px;
+    background-color: var(--white);
+    border: 1px solid var(--light-grey);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(35, 35, 35, 0.08);
+    text-align: center;
+}
+
+figure img,
+main > img {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+figcaption {
+    padding: 10px 4px 2px;
+    color: var(--medium-grey);
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* HOBBIES LIST */
+/* Keeps the original bullet points */
+section ul {
+    list-style: disc;
+    padding-left: 28px;
+    margin: 10px 0 24px;
+}
+
+section ul li {
+    padding: 4px 0;
+}
+
+section ul li::marker {
+    color: var(--dark-mustard);
+}
+
+/* GOALS LIST */
+/* Keeps the numbered list */
+section ol {
+    list-style: decimal;
+    padding-left: 30px;
+    margin: 10px 0 28px;
+}
+
+section ol li {
+    padding: 5px 0;
+}
+
+section ol li::marker {
+    color: var(--dark-mustard);
+    font-weight: bold;
+}
+
+/* SKILLS TABLE */
+table {
+    width: 100%;
+    max-width: 720px;
+    margin: 28px 0;
+    border-collapse: collapse;
+    background-color: var(--white);
+    box-shadow: 0 8px 24px rgba(35, 35, 35, 0.08);
+}
+
+table th,
+table td {
+    padding: 14px 18px;
+    text-align: left;
+    border: 1px solid #D8D6CF;
+}
+
+table th {
+    color: var(--white);
+    background-color: var(--dark-grey);
+    font-weight: bold;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #EFEEE9;
+}
+
+table tbody tr:hover {
+    background-color: #F5EDDA;
+}
+
+/* CONTACT FORM */
+form {
+    width: 100%;
+    max-width: 680px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: var(--white);
+    border: 1px solid var(--light-grey);
+    border-top: 5px solid var(--mustard);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(35, 35, 35, 0.08);
+}
+
+form div {
+    margin-bottom: 18px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--charcoal);
+    font-weight: 600;
+}
+
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 13px;
+    color: var(--text);
+    background-color: #FBFBF9;
+    border: 1px solid #C9C8C2;
+    border-radius: 6px;
+    font: inherit;
+    transition: 0.3s ease;
+}
+
+form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+/* FORM INPUT FOCUS EFFECT */
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border-color: var(--dark-mustard);
+    box-shadow: 0 0 0 3px rgba(196, 154, 36, 0.18);
+}
+
+/* SUBMIT BUTTON */
+form input[type="submit"] {
+    display: inline-block;
+    padding: 12px 28px;
+    color: var(--charcoal);
+    background-color: var(--mustard);
+    border: none;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background-color: var(--light-mustard);
+    transform: translateY(-2px);
+}
+
+/* LINKS */
+a {
+    color: var(--dark-mustard);
+}
+
+/* FOOTER */
+footer {
+    margin-top: 55px;
+    padding: 28px 7%;
+    color: #EEEEEE;
+    background-color: var(--charcoal);
+    text-align: center;
+    border-top: 4px solid var(--mustard);
+}
+
+footer a {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: var(--light-mustard);
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+footer p {
+    margin: 5px 0 0;
+    color: #C8C8C8;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px 6%;
+    }
+
+    header nav {
+        width: 100%;
+    }
+
+    nav ul {
+        gap: 4px;
+    }
+
+    nav a {
+        padding: 8px 11px;
+    }
+
+    main {
+        width: 90%;
+        margin: 28px auto;
+    }
+
+    form {
+        padding: 22px 18px;
+    }
+
+    table th,
+    table td {
+        padding: 11px 12px;
+    }
+}
+

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <style>
+        header{
+            background-color: #64aef8;
+            padding: 20px;
+            text-align: center;
+        }
+        strong{
+            color:plum;
+        }
+        li{
+            border: 1px;
+            border-style: solid;
+            border-color: plum;
+        }
+        form{
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        form div{
+            margin-bottom: 15px;
+        }
+        form div label{
+            display:inline-block;
+            width: 100px;
+        }
+        input[type="text"], input[type="email"]{
+            width: 50;
+            padding: 10px;
+            margin: 5px 0;
+            box-sizing: border-box;
+        }
+        input[type="radio"]{
+            margin: 5px;
+        }
+        input[type="text"], input[type="email"]{
+            background-color: #ee9292;
+        }
+        a:hover{
+            color: plum;
+            background-color: #64aef8;
+        }
+    </style>
+</head>
+<body>
+    <header><h1>My <strong>Portfolio</strong></h1></header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <ul>
+        <li>Turkana under DARA</li>
+        <li>Kitui under <a href="https://ksa.go.ke/KSA">KSA</a></li>
+        <li>SA under bigdata</li>
+        <li>Diani under AGN</li>
+    </ul>
+    <form>
+        <p>We send monthly newsletters to our community.Hey!! You made it here!</p>
+        <div class="full=name">
+            <div>
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name"/> <div/>
+        </div>
+        <div>
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name"/>
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email"/>
+        </div>
+        <div>
+            <label for="phone">Phone</label>
+            <input type="text" id="phone"/>
+        </div>
+        <div>
+            <label for="next-of-kin">Next of Kin</label>
+            <input type="text" id="next-of-kin"/>
+        </div>
+        <div><div><label for="gender">Gender</label></div>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender"/>
+        
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender"/>
+        </div>
+        <div>
+            <label for="message">Message:</label>
+             <textarea id="message" name="message" rows="1" required></textarea>
+        </div>
+        <div>
+            <label for="Consent">I agree to the collection and use of my email</label>
+            <input type="checkbox" id="Consent"/>
+        </div>
+        <div>
+            <p>Note: By submitting this form, you agree to our privacy policy and terms of service.</p>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+        <div>
+            <p>Thank you for your submission!! See ya!</p>
+        </div>
+    </form>
+
+</body>
+</html>
